@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">THIS TIMER</string>
+    <string name="alarm_title">Timer finished</string>
+    <string name="stop_alarm">Stop</string>
+</resources>
